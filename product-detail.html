@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/dark-theme.css">
+</head>
+<body>
+    <header class="sticky-header">
+        <nav class="navbar">
+            <div class="logo">BrandName</div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search...">
+            </div>
+            <div class="cart-icon">
+                <a href="cart.html">🛒</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="product-detail">
+            <div class="image-gallery">
+                <img id="main-image" src="../images/product1.jpg" alt="Product Image">
+                <div class="thumbnail-images">
+                    <img src="../images/product1.jpg" alt="Thumbnail 1" onclick="changeImage('../images/product1.jpg')">
+                    <img src="../images/product2.jpg" alt="Thumbnail 2" onclick="changeImage('../images/product2.jpg')">
+                    <img src="../images/product3.jpg" alt="Thumbnail 3" onclick="changeImage('../images/product3.jpg')">
+                </div>
+            </div>
+            <div class="product-info">
+                <h1>Product Title</h1>
+                <p class="price">$49.99</p>
+                <p class="description">This is a brief description of the product. It highlights the key features and benefits.</p>
+                
+                <div class="size-selector">
+                    <label for="size">Size:</label>
+                    <select id="size">
+                        <option value="s">S</option>
+                        <option value="m">M</option>
+                        <option value="l">L</option>
+                        <option value="xl">XL</option>
+                    </select>
+                </div>
+                
+                <div class="color-selector">
+                    <label for="color">Color:</label>
+                    <select id="color">
+                        <option value="red">Red</option>
+                        <option value="blue">Blue</option>
+                        <option value="green">Green</option>
+                    </select>
+                </div>
+                
+                <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="newsletter">
+            <h2>Subscribe to our newsletter</h2>
+            <input type="email" placeholder="Enter your email">
+            <button>Subscribe</button>
+        </div>
+        <div class="social-links">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script>
+        function changeImage(imageSrc) {
+            document.getElementById('main-image').src = imageSrc;
+        }
+
+        function addToCart() {
+            // Functionality to add the product to the cart
+            alert('Product added to cart!');
+        }
+    </script>
+</body>
+</html>

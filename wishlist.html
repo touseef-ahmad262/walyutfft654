@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wishlist - Clothing E-commerce</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/dark-theme.css">
+</head>
+<body>
+    <header class="sticky-header">
+        <nav class="navbar">
+            <div class="logo">BrandName</div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search...">
+            </div>
+            <div class="nav-icons">
+                <a href="cart.html" class="cart-icon">🛒</a>
+                <a href="login-signup.html" class="login-icon">👤</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="wishlist-section">
+            <h1>Your Wishlist</h1>
+            <div class="wishlist-items">
+                <!-- Example of a wishlist item -->
+                <div class="wishlist-item">
+                    <img src="../images/sample-product.jpg" alt="Product Name">
+                    <div class="item-details">
+                        <h2>Product Name</h2>
+                        <p>$99.99</p>
+                        <button class="remove-button">Remove</button>
+                    </div>
+                </div>
+                <!-- More wishlist items can be added here -->
+            </div>
+            <div class="empty-wishlist" style="display: none;">
+                <p>Your wishlist is currently empty.</p>
+                <a href="shop.html" class="btn">Start Shopping</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="newsletter-signup">
+            <h3>Subscribe to our newsletter</h3>
+            <input type="email" placeholder="Enter your email">
+            <button class="subscribe-button">Subscribe</button>
+        </div>
+        <div class="social-links">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/cart.js"></script>
+</body>
+</html>

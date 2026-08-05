@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Clothing E-commerce</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/dark-theme.css">
+</head>
+<body>
+    <header class="sticky-header">
+        <nav class="navbar">
+            <div class="logo">Clothing E-commerce</div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search products...">
+            </div>
+            <div class="cart-icon">
+                <a href="cart.html">🛒</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Your Shopping Cart</h1>
+        <div class="cart-items">
+            <!-- Cart items will be dynamically inserted here -->
+        </div>
+        <div class="cart-summary">
+            <h2>Cart Summary</h2>
+            <div class="total-price">
+                <span>Total:</span>
+                <span id="total-price">$0.00</span>
+            </div>
+            <button id="checkout-button">Proceed to Checkout</button>
+        </div>
+    </main>
+
+    <footer>
+        <div class="newsletter">
+            <h3>Subscribe to our newsletter</h3>
+            <input type="email" placeholder="Enter your email">
+            <button>Subscribe</button>
+        </div>
+        <div class="social-links">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+        </div>
+    </footer>
+
+    <script src="../assets/js/cart.js"></script>
+    <script src="../assets/js/theme-toggle.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
